@@ -1,0 +1,50 @@
+name: app_mini_foodly
+description: "Foodly - Premium Food Delivery App"
+publish_to: 'none'
+
+version: 2.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  provider: ^6.1.2
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+  flutter_rating_bar: ^4.0.1
+  animations: ^2.0.11
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+  flutter_launcher_icons: ^0.13.1
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/Burger Classic.jpg
+    - assets/images/Cheesecake New York.jpg
+    - assets/images/Chicken Crispy.jpg
+    - assets/images/Coca-Cola Classic.jpg
+    - assets/images/Double Smash Burger.jpg
+    - assets/images/Fondant Chocolat.jpg
+    - assets/images/Fresh Mango Juice.jpg
+    - assets/images/Pizza 4 Fromages.jpg
+    - assets/images/Pizza Pepperoni.jpg
+    - assets/images/Pizza Royale.jpg
+    - assets/images/Tacos Mexicain.jpg
+    - assets/images/Tacos XXL.jpg
+
