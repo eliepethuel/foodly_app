@@ -35,16 +35,16 @@ flutter:
   uses-material-design: true
 
   assets:
-    - assets/images/Burger Classic.jpg
-    - assets/images/Cheesecake New York.jpg
-    - assets/images/Chicken Crispy.jpg
-    - assets/images/Coca-Cola Classic.jpg
-    - assets/images/Double Smash Burger.jpg
-    - assets/images/Fondant Chocolat.jpg
-    - assets/images/Fresh Mango Juice.jpg
-    - assets/images/Pizza 4 Fromages.jpg
-    - assets/images/Pizza Pepperoni.jpg
-    - assets/images/Pizza Royale.jpg
-    - assets/images/Tacos Mexicain.jpg
-    - assets/images/Tacos XXL.jpg
+    - assets/images/Burger_Classic.jpg
+    - assets/images/Cheesecake_New_York.jpg
+    - assets/images/Chicken_Crispy.jpg
+    - assets/images/Coca-Cola_Classic.jpg
+    - assets/images/Double_Smash_Burger.jpg
+    - assets/images/Fondant_Chocolat.jpg
+    - assets/images/Fresh_Mango_Juice.jpg
+    - assets/images/Pizza_4_Fromages.jpg
+    - assets/images/Pizza_Pepperoni.jpg
+    - assets/images/Pizza_Royale.jpg
+    - assets/images/Tacos_Mexicain.jpg
+    - assets/images/Tacos_XXL.jpg
 

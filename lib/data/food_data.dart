@@ -5,7 +5,7 @@ const List<Food> foods = [
   Food(
     id: 'b1',
     name: 'Burger Classic',
-    image: 'assets/images/Burger Classic.jpg',
+    image: 'assets/images/Burger_Classic.jpg',
     price: 3500,
     category: 'Burger',
     rating: 4.8,
@@ -20,7 +20,7 @@ const List<Food> foods = [
   Food(
     id: 'b2',
     name: 'Double Smash Burger',
-    image: 'assets/images/Double Smash Burger.jpg',
+    image: 'assets/images/Double_Smash_Burger.jpg',
     price: 5500,
     category: 'Burger',
     rating: 4.9,
@@ -35,7 +35,7 @@ const List<Food> foods = [
   Food(
     id: 'b3',
     name: 'Chicken Crispy',
-    image: 'assets/images/Chicken Crispy.jpg',
+    image: 'assets/images/Chicken_Crispy.jpg',
     price: 4000,
     category: 'Burger',
     rating: 4.6,
@@ -52,7 +52,7 @@ const List<Food> foods = [
   Food(
     id: 'p1',
     name: 'Pizza Royale',
-    image: 'assets/images/Pizza Royale.jpg',
+    image: 'assets/images/Pizza_Royale.jpg',
     price: 5000,
     category: 'Pizza',
     rating: 4.7,
@@ -67,7 +67,7 @@ const List<Food> foods = [
   Food(
     id: 'p2',
     name: 'Pizza 4 Fromages',
-    image: 'assets/images/Pizza 4 Fromages.jpg',
+    image: 'assets/images/Pizza_4_Fromages.jpg',
     price: 5500,
     category: 'Pizza',
     rating: 4.8,
@@ -82,7 +82,7 @@ const List<Food> foods = [
   Food(
     id: 'p3',
     name: 'Pizza Pepperoni',
-    image: 'assets/images/Pizza Pepperoni.jpg',
+    image: 'assets/images/Pizza_Pepperoni.jpg',
     price: 5200,
     category: 'Pizza',
     rating: 4.9,
@@ -99,7 +99,7 @@ const List<Food> foods = [
   Food(
     id: 't1',
     name: 'Tacos Mexicain',
-    image: 'assets/images/Tacos Mexicain.jpg',
+    image: 'assets/images/Tacos_Mexicain.jpg',
     price: 4000,
     category: 'Tacos',
     rating: 4.5,
@@ -114,7 +114,7 @@ const List<Food> foods = [
   Food(
     id: 't2',
     name: 'Tacos XXL',
-    image: 'assets/images/Tacos XXL.jpg',
+    image: 'assets/images/Tacos_XXL.jpg',
     price: 6000,
     category: 'Tacos',
     rating: 4.7,
@@ -131,7 +131,7 @@ const List<Food> foods = [
   Food(
     id: 'd1',
     name: 'Coca-Cola Classic',
-    image: 'assets/images/Coca-Cola Classic.jpg',
+    image: 'assets/images/Coca-Cola_Classic.jpg',
     price: 1000,
     category: 'Boisson',
     rating: 4.3,
@@ -146,7 +146,7 @@ const List<Food> foods = [
   Food(
     id: 'd2',
     name: 'Fresh Mango Juice',
-    image: 'assets/images/Fresh Mango Juice.jpg',
+    image: 'assets/images/Fresh_Mango_Juice.jpg',
     price: 1500,
     category: 'Boisson',
     rating: 4.8,
@@ -161,7 +161,7 @@ const List<Food> foods = [
   Food(
     id: 'd3',
     name: 'Smoothie Tropical',
-    image: 'assets/images/Smoothie Tropical.jpg',
+    image: 'assets/images/Smoothie_Tropical.jpg',
     price: 2000,
     category: 'Boisson',
     rating: 4.9,
@@ -178,7 +178,7 @@ const List<Food> foods = [
   Food(
     id: 'ds1',
     name: 'Fondant Chocolat',
-    image: 'assets/images/Fondant Chocolat.jpg',
+    image: 'assets/images/Fondant_Chocolat.jpg',
     price: 2500,
     category: 'Dessert',
     rating: 4.9,
@@ -193,7 +193,7 @@ const List<Food> foods = [
   Food(
     id: 'ds2',
     name: 'Cheesecake New York',
-    image: 'assets/images/Cheesecake New York.jpg',
+    image: 'assets/images/Cheesecake_New_York.jpg',
     price: 2800,
     category: 'Dessert',
     rating: 4.7,
